@@ -2,9 +2,9 @@
 
 ![Code coverage badge graphic](https://raw.githubusercontent.com/wiki/pavpen/python-pavpen-geometry-calculator/status/tests/reports/codecov-badge.svg)
 
-* Commit: [7306d3cc1848e419130ac838ca14730513b89339](/pavpen/python-pavpen-geometry-calculator/blob/7306d3cc1848e419130ac838ca14730513b89339)
+* Commit: [a40a5d041f5d0fa931d31e9f684770fdc8821d86](/pavpen/python-pavpen-geometry-calculator/blob/a40a5d041f5d0fa931d31e9f684770fdc8821d86)
 * From branch: `main`
-* Time stamp: 2026-04-27T10:20:11+00:00
+* Time stamp: 2026-04-27T10:23:55+00:00
 
 | Name                                                                                                      |    Stmts |     Miss |   Branch |   BrPart |    Cover |   Missing |
 |---------------------------------------------------------------------------------------------------------- | -------: | -------: | -------: | -------: | -------: | --------: |
