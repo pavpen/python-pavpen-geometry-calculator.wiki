@@ -2,9 +2,9 @@
 
 ![Code coverage badge graphic](https://raw.githubusercontent.com/wiki/pavpen/python-pavpen-geometry-calculator/status/tests/reports/codecov-badge.svg)
 
-* Commit: [ff95aabc5effc43dbfca9fd97ad08bfe187024e4](/pavpen/python-pavpen-geometry-calculator/blob/ff95aabc5effc43dbfca9fd97ad08bfe187024e4)
+* Commit: [22956c6391a561f379636103ba6fe34a1e06a1a8](/pavpen/python-pavpen-geometry-calculator/blob/22956c6391a561f379636103ba6fe34a1e06a1a8)
 * From branch: `main`
-* Time stamp: 2026-05-06T06:00:47+00:00
+* Time stamp: 2026-05-08T05:30:52+00:00
 
 | Name                                                                                                      |    Stmts |     Miss |   Branch |   BrPart |    Cover |   Missing |
 |---------------------------------------------------------------------------------------------------------- | -------: | -------: | -------: | -------: | -------: | --------: |
@@ -15,7 +15,7 @@
 | src/pavpen/geometry\_calculator/float\_vector\_field\_operations.py                                       |       12 |        0 |        0 |        0 |     100% |           |
 | src/pavpen/geometry\_calculator/orthonormal\_basis\_calculator.py                                         |       34 |        0 |       10 |        0 |     100% |           |
 | src/pavpen/geometry\_calculator/planar\_rotation\_direction.py                                            |        4 |        0 |        0 |        0 |     100% |           |
-| src/pavpen/geometry\_calculator/rounded\_corner\_calculator.py                                            |       79 |        0 |       12 |        0 |     100% |           |
+| src/pavpen/geometry\_calculator/rounded\_corner\_calculator.py                                            |       83 |        0 |       14 |        0 |     100% |           |
 | src/pavpen/geometry\_calculator/vector\_field\_implementations/\_\_init\_\_.py                            |        2 |        0 |        0 |        0 |     100% |           |
 | src/pavpen/geometry\_calculator/vector\_field\_implementations/complex\_vector\_field\_operations.py      |       11 |        0 |        0 |        0 |     100% |           |
 | src/pavpen/geometry\_calculator/vector\_field\_implementations/tuple\_float\_vector\_field\_operations.py |       24 |        0 |        0 |        0 |     100% |           |
@@ -25,9 +25,9 @@
 | tests/test\_faults.py                                                                                     |       11 |        0 |        0 |        0 |     100% |           |
 | tests/test\_float\_vector\_field\_operations.py                                                           |       64 |        0 |        0 |        0 |     100% |           |
 | tests/test\_orthonormal\_basis\_calculator.py                                                             |       40 |        0 |        0 |        0 |     100% |           |
-| tests/test\_rounded\_corner\_calculator.py                                                                |       64 |        0 |        0 |        0 |     100% |           |
+| tests/test\_rounded\_corner\_calculator.py                                                                |       69 |        0 |        0 |        0 |     100% |           |
 | tests/test\_vector\_field\_operations.py                                                                  |       82 |        0 |        0 |        0 |     100% |           |
 | tests/vector\_field\_implementations/\_\_init\_\_.py                                                      |        0 |        0 |        0 |        0 |     100% |           |
 | tests/vector\_field\_implementations/test\_complex\_vector\_field\_operations.py                          |       14 |        0 |        0 |        0 |     100% |           |
 | tests/vector\_field\_implementations/test\_tuple\_float\_vector\_field\_operations.py                     |       14 |        0 |        0 |        0 |     100% |           |
-| **TOTAL**                                                                                                 |  **582** |    **0** |   **26** |    **0** | **100%** |           |
+| **TOTAL**                                                                                                 |  **591** |    **0** |   **28** |    **0** | **100%** |           |
